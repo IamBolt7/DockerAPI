@@ -1,0 +1,19 @@
+# Environment files
+.env
+
+# Python virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+
+# Local SQLite database and container volume data
+*.db
+*.sqlite
+*.sqlite3
+data/
+
+# OS metadata
+.DS_Store

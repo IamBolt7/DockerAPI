@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="DockerAPI — Containerized FastAPI Student Management Service, Automated Testing, and CI/CD Pipeline by Arnav Daftuar." />
+  <title>DockerAPI — Student Management Service</title>
+  <link rel="stylesheet" href="assets/css/site.css" />
+</head>
+<body>
+  <header class="global-nav">
+    <div class="nav-inner">
+      <a href="#overview" class="nav-brand" id="navHomeBtn">
+        <svg class="nav-mark" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <rect x="3" y="3" width="8" height="8" rx="2"></rect>
+          <rect x="13" y="3" width="8" height="8" rx="2" opacity="0.45"></rect>
+          <rect x="3" y="13" width="8" height="8" rx="2" opacity="0.45"></rect>
+          <rect x="13" y="13" width="8" height="8" rx="2"></rect>
+        </svg>
+        <span>DockerAPI</span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <button class="nav-link active" type="button" data-view="overview">Overview</button>
+        <button class="nav-link" type="button" data-view="routes">API Routes</button>
+        <button class="nav-link" type="button" data-doc="README.md">README</button>
+        <button class="nav-link" type="button" data-doc="docs/API_ROUTES.md">Routes Doc</button>
+        <button class="nav-link" type="button" data-doc="docs/DOCKER_AND_SCALING.md">Docker &amp; Scaling</button>
+        <button class="nav-link" type="button" data-doc="docs/CI_CD_GUIDE.md">CI/CD</button>
+        <a class="nav-link" href="https://github.com/IamBolt7/DockerAPI" target="_blank" rel="noopener noreferrer">GitHub</a>
+      </nav>
+
+      <div class="nav-utilities">
+        <button id="themeToggle" class="nav-text-btn" type="button" aria-label="Toggle monochrome appearance">Dark</button>
+      </div>
+    </div>
+  </header>
+
+  <div class="ribbon">
+    <div class="ribbon-inner">
+      <span>Unit 4 PBL Assignment — Made by <strong>Arnav Daftuar</strong>.</span>
+      <a href="https://iambolt7.github.io/Backend.Develepment.18722/" target="_blank" rel="noopener noreferrer">Back to Backend Development 18722 Portal &rsaquo;</a>
+    </div>
+  </div>
+
+  <!-- OVERVIEW VIEW -->
+  <main id="overviewView" class="wrap main-shell">
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">FastAPI · Docker · Compose · GitHub Actions</span>
+        <h1>DockerAPI. <span>Containerized Student Service.</span></h1>
+        <p class="hero-sub">
+          A stateless FastAPI and SQLAlchemy Student Management API with JWT authentication,
+          structured latency logging, Docker Compose persistence, Nginx load balancing, and
+          automated route testing on every push.
+        </p>
+        <div class="hero-actions">
+          <button class="btn btn-solid" type="button" data-view="routes">Explore API Routes</button>
+          <button class="btn btn-ghost" type="button" data-doc="README.md">Read Full README</button>
+          <a class="btn btn-ghost" href="https://github.com/IamBolt7/DockerAPI" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <div class="meta-row">
+          <span class="meta-label">Author</span>
+          <strong>Arnav Daftuar</strong>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Coursework</span>
+          <span>Backend Development (18722) — Unit 4 PBL</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Primary Stack</span>
+          <span>FastAPI, SQLAlchemy, PyJWT, bcrypt, Uvicorn</span>
+        </div>
+        <div class="meta-row">
+          <span class="meta-label">Container &amp; CI</span>
+          <span>Docker, Compose, Nginx, pytest, GitHub Actions</span>
+        </div>
+      </aside>
+    </section>
+
+    <section class="stats-grid" aria-label="System highlights">
+      <button class="stat-card" type="button" data-view="routes">
+        <span class="stat-num">11</span>
+        <span class="stat-title">API Endpoints</span>
+        <span class="stat-note">Health, JWT auth, and Student CRUD</span>
+      </button>
+      <button class="stat-card" type="button" data-doc="docs/CI_CD_GUIDE.md">
+        <span class="stat-num">9</span>
+        <span class="stat-title">Automated Tests</span>
+        <span class="stat-note">Verified via automationTesting.py</span>
+      </button>
+      <button class="stat-card" type="button" data-doc="docs/DOCKER_AND_SCALING.md">
+        <span class="stat-num">2</span>
+        <span class="stat-title">Compose Stacks</span>
+        <span class="stat-note">Single-node and Nginx scaled</span>
+      </button>
+      <button class="stat-card" type="button" data-doc="docs/CI_CD_GUIDE.md">
+        <span class="stat-num">2</span>
+        <span class="stat-title">Image Registries</span>
+        <span class="stat-note">GHCR and Docker Hub ready</span>
+      </button>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-head">
+        <h2>Connected Documentation</h2>
+        <p>Every guide maps directly to its Markdown file in the repository.</p>
+      </div>
+      <div class="doc-grid">
+        <article class="doc-card">
+          <span class="card-badge">Root</span>
+          <h3>Repository Hub</h3>
+          <p>Project layout, improvements over the JWT lab, quick start commands, and routing directory.</p>
+          <div class="card-links">
+            <button class="link-btn" type="button" data-doc="README.md">Read README &rsaquo;</button>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <span class="card-badge">Endpoints</span>
+          <h3>API Routes Reference</h3>
+          <p>Request schemas, ownership rules, error status codes, and curl commands for every endpoint.</p>
+          <div class="card-links">
+            <button class="link-btn" type="button" data-doc="docs/API_ROUTES.md">Read Guide &rsaquo;</button>
+            <button class="link-btn" type="button" data-view="routes">Interactive Tester &rsaquo;</button>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <span class="card-badge">Containers</span>
+          <h3>Docker and Scaling</h3>
+          <p>Layer-cached Dockerfile, Compose volume persistence, structured logs, and Nginx load balancing.</p>
+          <div class="card-links">
+            <button class="link-btn" type="button" data-doc="docs/DOCKER_AND_SCALING.md">Read Guide &rsaquo;</button>
+          </div>
+        </article>
+
+        <article class="doc-card">
+          <span class="card-badge">Automation</span>
+          <h3>Testing and CI/CD</h3>
+          <p>How automationTesting.py and GitHub Actions validate both local Uvicorn and Docker builds.</p>
+          <div class="card-links">
+            <button class="link-btn" type="button" data-doc="docs/CI_CD_GUIDE.md">Read Guide &rsaquo;</button>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="cards-section">
+      <div class="section-head">
+        <h2>Quick Run Commands</h2>
+        <p>Run the full stack locally in seconds.</p>
+      </div>
+      <div class="command-grid">
+        <div class="cmd-box">
+          <div class="cmd-label">Docker Compose</div>
+          <pre><code>docker compose up -d --build
+curl http://localhost:8000/health</code></pre>
+        </div>
+        <div class="cmd-box">
+          <div class="cmd-label">Automated Route Tests</div>
+          <pre><code>pytest automationTesting.py -v
+# or against port 8080:
+BASE_URL=http://127.0.0.1:8080 pytest automationTesting.py -v</code></pre>
+        </div>
+        <div class="cmd-box">
+          <div class="cmd-label">Nginx Horizontal Scaling</div>
+          <pre><code>docker compose -f docker-compose.scale.yml up -d --build --scale api=2
+curl http://localhost:8080/</code></pre>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- INTERACTIVE API ROUTES VIEW -->
+  <section id="routesView" class="wrap main-shell" hidden>
+    <div class="routes-header">
+      <div>
+        <span class="eyebrow">Interactive Endpoint Explorer</span>
+        <h1>Student Management API Routes</h1>
+        <p class="hero-sub">Inspect every route or test directly against a locally running container.</p>
+      </div>
+      <div class="base-url-box">
+        <label for="baseUrlInput">Target API Base URL</label>
+        <div class="base-url-row">
+          <input id="baseUrlInput" type="url" value="http://127.0.0.1:8000" />
+          <button id="pingHealthBtn" class="btn btn-solid" type="button">Check /health</button>
+        </div>
+        <div id="healthStatus" class="health-status">Run Docker Compose locally to test live endpoints from this page.</div>
+      </div>
+    </div>
+
+    <div class="token-bar">
+      <label for="jwtTokenInput">Bearer JWT (optional, auto-filled on /login test)</label>
+      <input id="jwtTokenInput" type="text" placeholder="Paste JWT access token for /me, /protected, PUT, DELETE..." />
+    </div>
+
+    <div id="routeList" class="route-list"></div>
+  </section>
+
+  <!-- MARKDOWN DOC READER VIEW -->
+  <section id="docView" class="wrap main-shell" hidden>
+    <div class="reader-bar">
+      <div class="reader-left">
+        <button id="backOverviewBtn" class="btn btn-ghost" type="button">&lsaquo; Overview</button>
+        <span id="docBreadcrumb" class="doc-breadcrumb">README.md</span>
+      </div>
+      <div class="reader-right">
+        <a id="githubSourceLink" class="btn btn-ghost" href="https://github.com/IamBolt7/DockerAPI/blob/main/README.md" target="_blank" rel="noopener noreferrer">View on GitHub</a>
+      </div>
+    </div>
+
+    <div class="reader-layout">
+      <aside class="reader-nav">
+        <div class="reader-nav-title">Documents</div>
+        <button class="doc-nav-item" type="button" data-doc="README.md">Main README</button>
+        <button class="doc-nav-item" type="button" data-doc="docs/API_ROUTES.md">API Routes</button>
+        <button class="doc-nav-item" type="button" data-doc="docs/DOCKER_AND_SCALING.md">Docker &amp; Scaling</button>
+        <button class="doc-nav-item" type="button" data-doc="docs/CI_CD_GUIDE.md">CI/CD Pipeline</button>
+      </aside>
+      <article id="markdownContent" class="markdown-body"></article>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <div>
+        <strong>DockerAPI</strong> — Containerized FastAPI Student Management Service
+      </div>
+      <div class="footer-links">
+        <a href="#overview" data-view="overview">Overview</a>
+        <a href="#routes" data-view="routes">API Routes</a>
+        <a href="#doc=README.md" data-doc="README.md">README</a>
+        <a href="https://github.com/IamBolt7/DockerAPI" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="https://github.com/IamBolt7/Backend.Develepment.18722" target="_blank" rel="noopener noreferrer">Backend.Develepment.18722</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/site.js"></script>
+</body>
+</html>
